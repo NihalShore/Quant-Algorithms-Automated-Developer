@@ -1,4 +1,4 @@
-# Quant Algorithms Automated Developer (QAAD)
+# Quant Algorithms Automated Developer
 
 Agentic research framework that **builds, backtests, scores, ranks and evolves** quantitative trading strategies.
 
